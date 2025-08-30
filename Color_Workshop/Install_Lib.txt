@@ -1,0 +1,7 @@
+.\.venv\Scripts\activate
+pip install --upgrade pip
+pip install opencv-python numpy
+pip install coloredlogs
+
+pip install pyserial
+pip install paho-mqtt

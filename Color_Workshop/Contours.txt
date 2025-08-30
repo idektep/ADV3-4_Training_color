@@ -1,0 +1,14 @@
+# ----- วาด Contours บนภาพต้นฉบับ -----
+contours_red, _ = cv2.findContours(mask_red, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+contours_green, _ = cv2.findContours(mask_green, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+
+# วาดเส้นสีแดง
+cv2.drawContours(img, contours_red, -1, (0, 0, 255), 2)
+
+# วาดเส้นสีเขียว
+cv2.drawContours(img, contours_green, -1, (0, 255, 0), 2)
+
+# ----- แสดงผล -----
+cv2.imshow("Detected Red & Green Areas with Contours", img)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
